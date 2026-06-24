@@ -1,0 +1,11 @@
+# Mengabaikan file environment lokal
+.env
+
+# Mengabaikan folder virtual environment Python (jika nanti iseng buat di lokal)
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Mengabaikan file log
+*.log
